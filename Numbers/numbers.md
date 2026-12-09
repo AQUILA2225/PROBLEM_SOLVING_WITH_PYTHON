@@ -22,6 +22,7 @@
 18. Write a Python program to find the sum of the digits of a number.
 19. Write a Python program to reverse a given integer.
 20. Write a Python program to check whether a number is a palindrome.
+21. Write a Python program to calculate the factorial of a number using a while loop.
 
 ## Level 2: Intermediate (20 Questions)
 
