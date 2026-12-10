@@ -1,6 +1,5 @@
 # Basic Level
 1. Create a list of 5 integers and print it.
-3. Access and print the last element of a list.
 4. Add an element to the end of a list.
 5. Insert an element at the 2nd position in a list.
 
@@ -25,6 +24,8 @@ Level 1: Beginner (20 Questions)
 18. Write a Python program to insert an element at a specific position in a list.
 19. Write a Python program to concatenate two lists without using the + operator.
 20. Write a Python program to copy one list into another without using the copy() method.
+21. Access and print the last element of a list.
+
 Level 2: Intermediate (20 Questions)
 1. Write a Python program to remove duplicate elements from a list while preserving the original order.
 2. Write a Python program to find all duplicate elements in a list.
